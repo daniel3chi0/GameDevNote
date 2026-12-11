@@ -1,0 +1,9 @@
+{
+  "id": "knowledge-map-sync",
+  "name": "知识地图同步（基础版）",
+  "version": "0.1.0",
+  "minAppVersion": "1.8.7",
+  "description": "手动预览并增量同步 Markdown 文档入口到 Excalidraw 知识地图。无自动同步、无网络请求。",
+  "author": "Vault local",
+  "isDesktopOnly": true
+}

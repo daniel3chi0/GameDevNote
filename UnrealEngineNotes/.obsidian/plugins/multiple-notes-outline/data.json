@@ -90,6 +90,8 @@
   "showPropertyLinks": true,
   "recent": {
     "file": [
+      "Camera/Lyra中的相机系统.md",
+      "Camera/Unreal默认相机系统.md",
       "GameFeature.md",
       "ModularGamePlay/GameFrameworkComponentManager.md",
       "开源项目分析/GD中的GAS设计.md",
@@ -117,9 +119,7 @@
       "Animations/LearnALSV4/ALSV4站立和蹲下状态.md",
       "Animations/LearnALSV4/Aim Offset瞄准偏移.md",
       "Animations/LearnALSV4/同步组设置.md",
-      "Animations/LearnALSV4/Virtual Bones 虚拟骨骼.md",
-      "AI - WorkFlow/AI时代的基础概念名词.md",
-      "开源项目分析/Lyra/Lyra背包系统.md"
+      "Animations/LearnALSV4/Virtual Bones 虚拟骨骼.md"
     ],
     "folder": []
   },

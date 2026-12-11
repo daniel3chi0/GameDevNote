@@ -13,16 +13,16 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Animations/LearnALSV4/LayerBlending.md",
+                "file": "GAS相关/激活的VS当前的 “预测键”.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "LayerBlending"
+              "title": "激活的VS当前的 “预测键”"
             }
           },
           {
-            "id": "8d468061b912c4ef",
+            "id": "9166a06d15b07c32",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -33,6 +33,20 @@
               },
               "icon": "lucide-file",
               "title": "Animation Slot"
+            }
+          },
+          {
+            "id": "efaff4bb3ba30ba9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Animations/LearnALSV4/Animation Montage.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Animation Montage"
             }
           },
           {
@@ -41,12 +55,68 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Animations/LearnALSV4/Animation Slot.md",
+                "file": "Camera/Lyra中的相机系统.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Animation Slot"
+              "title": "Lyra中的相机系统"
+            }
+          },
+          {
+            "id": "8011c7da7a2b94c3",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Camera/Lyra中的相机系统.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Lyra中的相机系统"
+            }
+          },
+          {
+            "id": "b758ff46d89855af",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "ModularGamePlay/UE5_ModularGameplay相关.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "UE5_ModularGameplay相关"
+            }
+          },
+          {
+            "id": "940f7ce02f03ff5c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "ModularGamePlay/UE5_ModularGameplay相关.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "UE5_ModularGameplay相关"
+            }
+          },
+          {
+            "id": "b6ba14d5bd1a8005",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Excalidraw/知识地图/基础版同步使用说明.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "基础版同步使用说明"
             }
           },
           {
@@ -55,90 +125,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Animations/LearnALSV4/AnimationLayer动画层.md",
+                "file": "Camera/Lyra中的相机系统.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "AnimationLayer动画层"
-            }
-          },
-          {
-            "id": "2689d22626ed12e7",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Animations/LearnALSV4/AnimationLayer动画层.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "AnimationLayer动画层"
-            }
-          },
-          {
-            "id": "dd9d74f823a747ba",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "GAS相关/GIC-多人GAS.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "GIC-多人GAS"
-            }
-          },
-          {
-            "id": "7af6fbc3b320a4f5",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "GAS相关/GIC-多人GAS.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "GIC-多人GAS"
-            }
-          },
-          {
-            "id": "425edb836dbc639d",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "GameFeature.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "GameFeature"
-            }
-          },
-          {
-            "id": "271b20a6da82708e",
-            "type": "leaf",
-            "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "New tab"
-            }
-          },
-          {
-            "id": "c7c5e38079d0930e",
-            "type": "leaf",
-            "state": {
-              "type": "image",
-              "state": {
-                "file": "Game AI相关/AI 行为树 Media/7.png"
-              },
-              "icon": "lucide-image",
-              "title": "7"
+              "title": "Lyra中的相机系统"
             }
           }
         ],
@@ -162,10 +154,12 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
-              "title": "Files"
+              "title": "文件列表"
             }
           },
           {
@@ -174,7 +168,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "虚拟骨骼",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -182,7 +176,7 @@
                 "sortOrder": "alphabetical"
               },
               "icon": "lucide-search",
-              "title": "Search"
+              "title": "搜索"
             }
           },
           {
@@ -199,7 +193,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 324.5
   },
   "right": {
     "id": "f90a995309f0c52a",
@@ -262,13 +256,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Animations/LearnALSV4/Virtual Bones.md",
+                "file": "Camera/Lyra中的相机系统.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of Virtual Bones"
+              "title": "大纲"
             }
           },
           {
@@ -280,74 +274,105 @@
               "icon": "files",
               "title": "MNO - file view"
             }
+          },
+          {
+            "id": "87d857adc6a973f2",
+            "type": "leaf",
+            "state": {
+              "type": "claudian-view",
+              "state": {
+                "tabWorkspace": {
+                  "version": 1,
+                  "openTabs": [
+                    {
+                      "tabId": "tab-1796872154586-wnpxf87",
+                      "conversationId": "conv-1796872949421-ey6rv85wf"
+                    },
+                    {
+                      "tabId": "tab-1796979475280-8pcwq54",
+                      "conversationId": "conv-1796979479041-2ekcdygcm",
+                      "preview": true
+                    }
+                  ],
+                  "activeTabId": "tab-1796979475280-8pcwq54",
+                  "expandedTitleTabIds": [
+                    "tab-1796872154586-wnpxf87",
+                    "tab-1796979475280-8pcwq54"
+                  ]
+                }
+              },
+              "icon": "bot",
+              "title": "Claudian"
+            }
           }
         ],
-        "currentTab": 4
+        "currentTab": 5
       }
     ],
     "direction": "horizontal",
-    "width": 288.5,
-    "collapsed": true
+    "width": 1100.5
   },
   "left-ribbon": {
     "hiddenItems": {
-      "switcher:Open quick switcher": false,
-      "graph:Open graph view": false,
-      "canvas:Create new canvas": false,
-      "daily-notes:Open today's daily note": false,
-      "templates:Insert template": false,
-      "command-palette:Open command palette": false,
-      "bases:Create new base": false,
-      "obsidian-excalidraw-plugin:New drawing": false
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false,
+      "obsidian-excalidraw-plugin:New drawing": false,
+      "realclaudian:Open Claudian": false,
+      "obsidian-excalidraw-plugin:新建绘图文件": false
     }
   },
-  "active": "425edb836dbc639d",
+  "active": "87d857adc6a973f2",
   "lastOpenFiles": [
-    "ModularGamePlay/GameFrameworkComponentManager.md",
-    "开源项目分析/GD中的GAS设计.md",
-    "模块相关/UE插件和模块.md",
-    "GAS相关/GIC-多人GAS.md",
-    "GAS相关/GIC-多人GAS（Media）/45.png",
-    "GAS相关/GIC-多人GAS（Media）/44.png",
-    "GAS相关/GIC-多人GAS（Media）/43.png",
-    "GAS相关/GIC-多人GAS（Media）/42.png",
-    "GAS相关/GIC-多人GAS（Media）/41.png",
-    "GAS相关/GIC-多人GAS（Media）/40.png",
-    "GAS相关/GIC-多人GAS（Media）/39.png",
-    "GAS相关/GIC-多人GAS（Media）/38.png",
-    "GAS相关/GIC-多人GAS（Media）/37.png",
-    "GAS相关/GIC-多人GAS（Media）/36.png",
-    "GAS相关/SendGameplayEventToActor激活本地预测GA参数网络序列化.md",
-    "GAS相关/在GA中获取WorldContextObject.md",
-    "GameFeature.md",
-    "UnrealEngineNotes/GAS相关/GIC-多人GAS（Media）/1.png.md",
-    "UnrealEngineNotes/GAS相关/GIC-多人GAS（Media）",
-    "UnrealEngineNotes/GAS相关",
-    "UnrealEngineNotes",
-    "开源项目分析/Lyra/Lyra动画蓝图的结构.md",
-    "GAS相关/GIC-多人GAS（Media）",
-    "Animations/LearnALSV4/动画层接口.md",
-    "Animations/LearnALSV4/AnimationLayer动画层.md",
-    "Animations/LearnALSV4/LayerBlending.md",
-    "Animations/LearnALSV4/IK和FK.md",
-    "Animations/LearnALSV4/LayeredBlendPerBone分层混合.md",
-    "Animations/LearnALSV4/重定向动画.md",
-    "Animations/LearnALSV4/同骨架的骨骼网格体的动画蓝图的动态复用.md",
-    "Animations/LearnALSV4/骨骼动画变换的不同空间的含义.md",
-    "Animations/LearnALSV4/手持道具到OverlayLayer.md",
-    "Animations/LearnALSV4/动画层接口Media",
-    "开源项目分析/Lyra/Lyra动画蓝图的结构",
+    "Excalidraw/知识地图/04-相机系统.excalidraw.md",
+    "Excalidraw/知识地图/基础版同步使用说明.md",
+    "ModularGamePlay/UE5_ModularGameplay相关.md",
+    "Camera/Unreal默认相机系统.md",
+    "Excalidraw/知识地图/03-动画层与装备切换.excalidraw.md",
+    "Excalidraw/知识地图/01-角色动画与姿势混合.excalidraw.md",
+    "Excalidraw/知识地图/00-知识地图入口.md",
+    "Excalidraw/知识地图/_tools/check-layout.cjs",
+    "Excalidraw/知识地图/_tools",
+    "Excalidraw/AGENTS.md",
+    "fix-map-layout.cjs",
+    "check-map-layout.cjs",
+    "Excalidraw/知识地图/02-骨骼空间与动画复用.excalidraw.md",
+    "Excalidraw/知识地图/10-智能工具与知识库协作.excalidraw.md",
+    "Excalidraw/知识地图/11-笔记引用与发布测试.excalidraw.md",
     "Excalidraw/Drawing 2026-04-04 23.41.33.excalidraw.md",
-    "Animations/LyraLocomotion",
-    "Excalidraw/Drawing 2025-09-08 23.45.47.excalidraw.md",
-    "Test/OB2NotionT1.md",
-    "Animations/LearnALSV4/叠加动画.md",
-    "Animations/LearnALSV4/Animation Slot.md",
-    "Animations/LearnALSV4/Animation Montage.md",
-    "Animations/LearnALSV4/ALSV4站立和蹲下状态.md",
-    "Animations/LearnALSV4/Aim Offset瞄准偏移.md",
-    "AI - WorkFlow/AI时代的基础概念名词Media",
-    "AI - WorkFlow",
-    "开源项目分析/Lyra/Lyra背包系统"
+    "Excalidraw/知识地图/09-游戏决策逻辑.excalidraw.md",
+    "Excalidraw/知识地图/08-C++值类别与转发.excalidraw.md",
+    "Excalidraw/知识地图/07-插件模块与编辑器扩展.excalidraw.md",
+    "Excalidraw/知识地图/06-模块化功能与生命周期.excalidraw.md",
+    "Excalidraw/知识地图/05-技能系统与网络预测.excalidraw.md",
+    "Excalidraw/知识地图",
+    "build-knowledge-maps.cjs",
+    "restructure-modular.cjs",
+    "AGENTS.md",
+    "Camera/Lyra中的相机系统.md",
+    "Camera/ALSV4中的相机系统.md",
+    "GameFeature.md",
+    "Lyra的镜前阻挡物剔除Penetration.md",
+    "Animations/LearnALSV4/Virtual Bones 虚拟骨骼.md",
+    "GAS相关/GIC-多人GAS.md",
+    "GAS相关/激活的VS当前的 “预测键”.md",
+    "GAS相关/SendGameplayEventToActor激活本地预测GA参数网络序列化.md",
+    "Camera/Lyra中的相机系统Media/1.png",
+    "Camera/Lyra中的相机系统Media",
+    "开源项目分析/Lyra/Lyra背包系统/9.png",
+    "Camera/ALSV4中的相机系统Media/15.png",
+    "Camera/ALSV4中的相机系统Media/14.png",
+    "Camera/ALSV4中的相机系统Media/13.png",
+    "Camera/ALSV4中的相机系统Media/12.png",
+    "Camera/ALSV4中的相机系统Media/11.png",
+    "Camera/ALSV4中的相机系统Media/10.png",
+    "Camera/ALSV4中的相机系统Media/9.png",
+    "Camera/ALSV4中的相机系统Media/8.png",
+    "Camera/ALSV4中的相机系统Media",
+    "Camera/Unreal默认相机系统Media"
   ]
 }

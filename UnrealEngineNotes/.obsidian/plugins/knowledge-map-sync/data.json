@@ -1,0 +1,211 @@
+{
+  "schema": 1,
+  "notes": {
+    "AGENTS.md": {
+      "hash": "8b329755d48b0a4f6b6d692efd1f0ecabd0539cb529ba8f7518c724fee6ac120",
+      "nonempty": true
+    },
+    "GameFeature.md": {
+      "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "nonempty": false
+    },
+    "OB2NotionT1 2cba95db5cc38150aa99c9ab7c0c18f3.md": {
+      "hash": "414e33bc027d105bb0e46e6ac314db58866c22cd0eb5a082ecc0a52b34710e54",
+      "nonempty": true
+    },
+    "Lyra中的AimingAlpha和CurrentSpreadAngleMultiplier.md": {
+      "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "nonempty": false
+    },
+    "模块相关/模块链接包含.md": {
+      "hash": "02e68f2fac984a3b8afd933a7367d1bcb38c52cb0e8987200fedfce9fe75bd3d",
+      "nonempty": true
+    },
+    "模块相关/UE插件和模块.md": {
+      "hash": "86bdd3e365d4e94c28f3628d90869480ee1ec7cfc7faf1217029a2cfc773cf8d",
+      "nonempty": true
+    },
+    "开源项目分析/GD中的GAS设计.md": {
+      "hash": "f2fd7db894e876655f07f674be8058e3123599a3ca826c25d426cf77203c0015",
+      "nonempty": true
+    },
+    "开源项目分析/Lyra/Lyra背包系统.md": {
+      "hash": "39586f096b71a532f78ee627172d1325f920ad7a7303554b96ba3c2977da08b5",
+      "nonempty": true
+    },
+    "开源项目分析/Lyra/Lyra动画蓝图的结构.md": {
+      "hash": "1c0a37e3d5bcb46c12cfc67952d66db705edb5b4722c4c2ae985622e6cbb9596",
+      "nonempty": true
+    },
+    "Test/OB2NotionT2.md": {
+      "hash": "d2e72782aef1036725e86e41a7fbaac0960fbc8cfeb80070781cb0960df81ee9",
+      "nonempty": true
+    },
+    "Test/OB2NotionT1.md": {
+      "hash": "dab185d4d7a4527b6a15ecb7e3b4e7de75a6721da337ec3275e26370d072a16c",
+      "nonempty": true
+    },
+    "Plugin&Editor/UE4自定义可旋转Joystick.md": {
+      "hash": "ebc2b7b2cc49c77cb1bd71cb1f1e56ab21b8451f5e502a32d62f5c7c4d533d1c",
+      "nonempty": true
+    },
+    "Lyra的镜前阻挡物剔除Penetration.md": {
+      "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "nonempty": false
+    },
+    "ModularGamePlay/UE5_ModularGameplay相关.md": {
+      "hash": "c5020dce191db1c041c0c706bd931019394788868d9337cd7c61c40aa711a3f7",
+      "nonempty": true
+    },
+    "ModularGamePlay/GameFrameworkComponentManager.md": {
+      "hash": "d81c5a38afe3c76f74a795179190a53ba21a302c50861a2c28ba72945120e8a1",
+      "nonempty": true
+    },
+    "GamePlay相关/关卡旅行.md": {
+      "hash": "ee6c864d1bdb3be961fb64fc89dbc187d9500664fb59d3308787be9bb363eceb",
+      "nonempty": true
+    },
+    "GamePlay相关/UE垃圾回收规则.md": {
+      "hash": "d3ab573a28f328ac11fe9f63fd7fd857eb501e2b4706d17694a0282c89314fbd",
+      "nonempty": true
+    },
+    "GAS相关/激活的VS当前的 “预测键”.md": {
+      "hash": "5b2cf6b20826533bfe57bd60d43c5352c2803b3cf564ecd5bdedbad6e32cb518",
+      "nonempty": true
+    },
+    "GAS相关/Aura客户端向服务器发送TargetData.md": {
+      "hash": "acb375e0627fbde1d475c62c22e1a9b7e28016d6c5b8883830e8d937e73b9277",
+      "nonempty": true
+    },
+    "GAS相关/AbilityTask中的网络复制事件.md": {
+      "hash": "8f599210357e54e20497cd46423bd706d29054cd8b6f7edd524126ee7b360fc0",
+      "nonempty": true
+    },
+    "GAS相关/在GA中获取WorldContextObject.md": {
+      "hash": "ccd15283268b2b8572584cd085b9eca22a47d088227e1c21fe26043956273c7f",
+      "nonempty": true
+    },
+    "GAS相关/SendGameplayEventToActor激活本地预测GA参数网络序列化.md": {
+      "hash": "5dc0baef7ad1cb6574d82fc9746c986700e33008a879edac8e606592102b9ddf",
+      "nonempty": true
+    },
+    "GAS相关/GIC-多人GAS.md": {
+      "hash": "93ac96eaf17a944667ed4b496b05e3cf6e0be3b17e428b72bea5dbb64588dbab",
+      "nonempty": true
+    },
+    "GAS相关/GA预测key.md": {
+      "hash": "c941877e49f5756ccac98688f870e4c73af7baa85362d6b44fcf508b525dae11",
+      "nonempty": true
+    },
+    "GAS相关/Attribute值变动触发流程.md": {
+      "hash": "74b0515136543613b849e99f3f846803b5eef40c1c383032f6fa53b43c0c1718",
+      "nonempty": true
+    },
+    "Game AI相关/状态树 StateTree.md": {
+      "hash": "245df38c91dcf673bd725334419911a4785a110ab2a04d3868c846a69a197b8b",
+      "nonempty": true
+    },
+    "Game AI相关/AI 行为树.md": {
+      "hash": "41afd26604cc8461d0600b4a24d37bde2c68ffd449a90bd6b5d56a1fbf0543bf",
+      "nonempty": true
+    },
+    "Camera/ALSV4中的相机系统.md": {
+      "hash": "9f4f22449eff0b18fdd4a1a47542b0aa1e7273ecabc4199a045882ad10009b5e",
+      "nonempty": true
+    },
+    "Camera/Unreal默认相机系统.md": {
+      "hash": "145b6b1e25f0be6135e4067ff2e721adff21785b6c2929b64e79fc801e7dbddc",
+      "nonempty": true
+    },
+    "Camera/Lyra中的相机系统.md": {
+      "hash": "2cb85661c5a6b75abd798bf29ff72ed86ad7c937cc450f5ce5bc047f20cb9dd9",
+      "nonempty": true
+    },
+    "C++特性/左值与右值和万能引用，引用折叠.md": {
+      "hash": "854b17d28b8ddd387da73b5cf7303201081203d9ce863eea815f87256b3196c8",
+      "nonempty": true
+    },
+    "C++特性/完美转发.md": {
+      "hash": "2cf11383547091d3204a950d41429ab62843269e80f3e8420c2ab7326446496d",
+      "nonempty": true
+    },
+    "C++特性/move vs forward.md": {
+      "hash": "857f93471e35697eb22ee2b4cf7e7bb75d96795a0d4e64993c9ac590975ca671",
+      "nonempty": true
+    },
+    "Animations/LearnALSV4/手持道具到OverlayLayer.md": {
+      "hash": "2d0c6e1f3c6a2ee01a2236095f9117c8f091d655098dff5559a05a70a8ff7ccd",
+      "nonempty": true
+    },
+    "Animations/LearnALSV4/同骨架的骨骼网格体的动画蓝图的动态复用.md": {
+      "hash": "71663635cff3f6482d8f385a4359d14fc79773feb6268c79fedc0f8b54430058",
+      "nonempty": true
+    },
+    "Animations/LearnALSV4/同步组设置.md": {
+      "hash": "22bceb706ba6adc16c1506253984cc47611ff48bff7d07bfa981e0da97bc42ab",
+      "nonempty": true
+    },
+    "Animations/LearnALSV4/骨骼动画变换的不同空间的含义.md": {
+      "hash": "a37d32ebb1485f94220840791a60ab6269d9bd9735997afbcdc947cb42aa6aff",
+      "nonempty": true
+    },
+    "Animations/LearnALSV4/重定向动画.md": {
+      "hash": "12bbfbbe0f75df45aabba6b6c1486212e6088da9d61fe2dba928be12811510df",
+      "nonempty": true
+    },
+    "Animations/LearnALSV4/叠加动画.md": {
+      "hash": "48ce181d0ee110134b9190ba2608b897dda31f98896db11a1429ac74cbbfd486",
+      "nonempty": true
+    },
+    "Animations/LearnALSV4/动画层接口.md": {
+      "hash": "c5c09d297473bd85a2c246d19d238d7779e3477eea4048997a08aae826f0cc0a",
+      "nonempty": true
+    },
+    "Animations/LearnALSV4/Virtual Bones 虚拟骨骼.md": {
+      "hash": "55a4eef1ea29b4695707d3387fb69dfbb7600db01c8bf9f002016c5eb265b8d9",
+      "nonempty": true
+    },
+    "Animations/LearnALSV4/Outline 从Character解析ALSV4结构.md": {
+      "hash": "ba806004872ecca1ecce315e7efb06d4c59e52da3e646a6047274470e2d9dd41",
+      "nonempty": true
+    },
+    "Animations/LearnALSV4/LayeredBlendPerBone分层混合.md": {
+      "hash": "6fdf83d454dc2e45951ddb26d745e47a430285e8119a0bfa4fb11e99559a7a9b",
+      "nonempty": true
+    },
+    "Animations/LearnALSV4/LayerBlending.md": {
+      "hash": "0d35e4879b57e2b219fbfd832d64a6c740579cdedf1d09698caa9e7fec136d4f",
+      "nonempty": true
+    },
+    "Animations/LearnALSV4/IK和FK.md": {
+      "hash": "772a4513a0e1f7038898eed818b68d4e0ae751c7e31f2dc7ff1eec4a05c237f7",
+      "nonempty": true
+    },
+    "Animations/LearnALSV4/Animation Slot.md": {
+      "hash": "17fee98847cde7b210ffb06721e6e32bc02b5d24a872e248ba0f9c0a3c906a04",
+      "nonempty": true
+    },
+    "Animations/LearnALSV4/Animation Montage.md": {
+      "hash": "28206e36e0eeb32ef8f22d28f6e3ee4ee1d61aab1d6c7fb8d5fa95b81b23050e",
+      "nonempty": true
+    },
+    "Animations/LearnALSV4/AnimationLayer动画层.md": {
+      "hash": "1af3a3530e9f8fd598e64d2a529510ba4ff79d68051ad2a20ecec3b74917dec2",
+      "nonempty": true
+    },
+    "Animations/LearnALSV4/ALSV4站立和蹲下状态.md": {
+      "hash": "50a1a7bdd9da9f5b9bf1e9d88ca7950f600c7f47ddb30af630a4f928bfa02ea6",
+      "nonempty": true
+    },
+    "Animations/LearnALSV4/Aim Offset瞄准偏移.md": {
+      "hash": "b21e7b37ad4d35e3d35a6bd2fc7ac15b3e92556be5030054a445de33dcca240d",
+      "nonempty": true
+    },
+    "AI - WorkFlow/AI时代的基础概念名词.md": {
+      "hash": "18f75a52be813133d2b0bd3b8ea2d9f128f25e4b3314ea634d2f0623ccb81eb2",
+      "nonempty": true
+    }
+  },
+  "moves": {},
+  "history": []
+}

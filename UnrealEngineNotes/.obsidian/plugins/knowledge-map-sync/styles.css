@@ -1,0 +1,6 @@
+.knowledge-map-sync .kms-rows {max-height:55vh;overflow:auto;}
+.knowledge-map-sync .kms-row {border-bottom:1px solid var(--background-modifier-border);padding:8px 0 14px;}
+.knowledge-map-sync .kms-row .setting-item-name {overflow-wrap:anywhere;}
+.knowledge-map-sync .kms-map-select {display:block;width:100%;height:auto;min-height:110px;margin-bottom:8px;}
+.knowledge-map-sync .kms-row small {display:block;color:var(--text-muted);}
+.knowledge-map-sync .kms-message {white-space:pre-wrap;overflow-wrap:anywhere;}
